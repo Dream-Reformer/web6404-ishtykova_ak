@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Робин Гуд — Таблица фильмов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <a class="site-header__brand" href="index.html">Легенда о Робин Гуде</a>
+            <nav class="site-nav" aria-label="Основная навигация">
+                <a class="site-nav__link" href="index.html">Главная</a>
+                <a class="site-nav__link" href="adaptations.html">Экранизации</a>
+                <a class="site-nav__link" href="table.html" aria-current="page">Таблица фильмов</a>
+                <a class="site-nav__link" href="recommendation.html">Предложить фильм</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page">
+        <h1>Сводная таблица главных экранизаций</h1>
+        <p>Список загружается с сервера при открытии страницы и обновляется каждые 5 минут.</p>
+        <button class="button" id="refresh-films" type="button">Обновить таблицу</button>
+        <p class="table-status" id="table-status" role="status">Ожидание загрузки…</p>
+        <noscript><p>Для загрузки таблицы включите JavaScript в браузере.</p></noscript>
+        <div class="film-table-wrap">
+            <table class="film-table">
+                <thead>
+                    <tr>
+                        <th class="film-table__cell">Название фильма</th>
+                        <th class="film-table__cell film-table__cell_center">Год</th>
+                        <th class="film-table__cell">Особенности</th>
+                    </tr>
+                </thead>
+                <tbody id="films-body"></tbody>
+            </table>
+        </div>
+    </main>
+    <script src="table.js"></script>
+</body>
+</html>
